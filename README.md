@@ -21,7 +21,7 @@ Then visit `http://localhost:8000`.
 
 ## Before public launch
 
-- Replace the generic LinkedIn destination in `index.html` with your exact public profile URL.
+- Keep your LinkedIn profile URL and public credentials current.
 - Review role title, dates and all public claims for accuracy.
 - Add a professional headshot only if desired.
 - Consider adding a verified CV PDF and selected public speaking, writing or mentoring contributions.
