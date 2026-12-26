@@ -30,3 +30,9 @@ Then visit `http://localhost:8000`.
 ## Content principles
 
 This profile intentionally uses broad, public-safe descriptions. It does not disclose internal Cyncly product architecture, customer information, non-public metrics or confidential initiatives.
+
+## Version history
+
+- `index.html` is the canonical homepage and the only page actively updated for ongoing portfolio improvements.
+- `archive.html` is a preserved snapshot of the original homepage before the next content iteration. It is retained as a static reference and is not part of the main navigation.
+- Future archive snapshots should be created before significant redesigns; routine content improvements should continue on `index.html`.
