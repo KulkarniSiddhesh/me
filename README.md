@@ -17,7 +17,7 @@ Then visit `http://localhost:8000`.
 1. Make this repository **public** (GitHub Pages on the free plan requires a public repository).
 2. In GitHub, open **Settings → Pages** and set the build/deployment source to **GitHub Actions**.
 3. The included workflow `.github/workflows/pages.yml` deploys the site on every push to `main`.
-4. When the workflow succeeds, the project site will be available at `https://kulkanisiddhesh.github.io/me/`.
+4. When the workflow succeeds, the project site will be available at `https://kulkarnisiddhesh.github.io/me/`.
 
 ## Before public launch
 
