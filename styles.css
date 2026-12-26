@@ -92,3 +92,34 @@
 .direct-contact a:hover strong{color:var(--cyan)}
 .availability-note{font-size:11px;line-height:1.7;color:#9cacc0;margin:20px 0 0}
 @media(max-width:760px){.distributed{padding:54px 0 48px}.distributed-grid{grid-template-columns:1fr;gap:25px}.impact-story-grid{grid-template-columns:1fr}.impact-story{padding:21px}.direct-contact{flex-direction:column;gap:18px}.direct-contact a strong{font-size:12px}}
+
+/* Dedicated executive leadership case studies */
+.case-hero{padding:145px 0 95px;max-width:1200px}
+.case-hero h1{font:800 clamp(43px,7vw,82px)/1.04 var(--display);letter-spacing:-.065em;max-width:900px;margin:25px 0}
+.case-hero-lede{font-size:15px;line-height:1.85;color:#a7b5c7;max-width:650px;margin:0 0 28px}
+.case-study{padding:85px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
+.case-number{font-size:9px;letter-spacing:.17em;color:var(--cyan);font-weight:700;margin-bottom:35px}
+.case-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:70px;align-items:start}
+.case-main h2{font:750 clamp(30px,4vw,48px)/1.13 var(--display);letter-spacing:-.05em;margin:0 0 18px;max-width:800px}
+.case-intro{font-size:15px;line-height:1.85;color:#c0cad7;max-width:780px;margin:0 0 36px}
+.case-part{margin:0 0 29px;max-width:790px}
+.case-part h3{font:700 15px var(--display);margin:0 0 10px;color:#e7edf5}
+.case-part p,.case-part li{font-size:12px;line-height:1.85;color:#a7b5c7}
+.case-part ul{padding-left:19px;margin:0}
+.case-part li{padding:0 0 8px 4px}
+.case-aside{position:sticky;top:110px;padding:25px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.025)}
+.case-aside>span{font-size:8px;letter-spacing:.16em;color:var(--cyan);font-weight:700}
+.case-aside>strong{display:block;font:800 39px/1.15 var(--display);letter-spacing:-.05em;margin:15px 0 8px;color:#e7edf5}
+.case-aside p{font-size:11px;line-height:1.7;color:#9cacc0;margin:0}
+.aside-rule{height:1px;background:var(--line);margin:22px 0}
+.case-aside b{display:block;font-size:12px;line-height:1.7;color:#e7edf5;margin-top:12px}
+.case-quote{margin:35px 0 0;padding:25px;border-left:2px solid var(--cyan);background:rgba(94,234,212,.045);font:600 18px/1.5 var(--display);color:#e7edf5}
+.case-quote small{display:block;font:400 10px/1.7 var(--body);color:#91a1b6;margin-top:13px}
+.case-close{padding:80px 0 110px}
+.case-close-panel{padding:48px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(20,34,54,.82),rgba(13,24,40,.58))}
+.case-close-panel h2{font:750 clamp(29px,4vw,46px)/1.15 var(--display);letter-spacing:-.05em;margin:22px 0}
+.case-close-panel>p{font-size:12px;line-height:1.8;color:#a7b5c7;max-width:620px}
+.case-close-panel .hero-actions{margin-top:25px}
+.case-nav{gap:22px}
+@media(max-width:850px){.case-layout{grid-template-columns:1fr;gap:25px}.case-aside{position:static;max-width:none}.case-hero{padding:105px 0 65px}.case-study{padding:60px 0}.case-close-panel{padding:27px}}
+@media(max-width:650px){.case-nav{display:none}.case-hero h1{font-size:43px}.case-intro{font-size:13px}.case-part p,.case-part li{font-size:11px}.case-quote{font-size:16px}.case-close{padding:55px 0 75px}}
