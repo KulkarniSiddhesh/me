@@ -36,3 +36,11 @@ This profile intentionally uses broad, public-safe descriptions. It does not dis
 - `index.html` is the canonical homepage and the only page actively updated for ongoing portfolio improvements.
 - `archive.html` is a preserved snapshot of the original homepage before the next content iteration. It is retained as a static reference and is not part of the main navigation.
 - Future archive snapshots should be created before significant redesigns; routine content improvements should continue on `index.html`.
+
+
+## Leadership case studies
+
+- `index.html` remains the canonical homepage.
+- `case-studies.html` contains three public-safe leadership case studies: delivery predictability, customer performance and stability recovery, and engineering organisation growth with distributed-team leadership.
+- `archive-2026-12-26.html` preserves the homepage before the case-study expansion.
+- Keep customer identities, internal incident references, unreleased roadmap details, and unverified technical root causes out of public case studies.
