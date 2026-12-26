@@ -123,3 +123,8 @@
 .case-nav{gap:22px}
 @media(max-width:850px){.case-layout{grid-template-columns:1fr;gap:25px}.case-aside{position:static;max-width:none}.case-hero{padding:105px 0 65px}.case-study{padding:60px 0}.case-close-panel{padding:27px}}
 @media(max-width:650px){.case-nav{display:none}.case-hero h1{font-size:43px}.case-intro{font-size:13px}.case-part p,.case-part li{font-size:11px}.case-quote{font-size:16px}.case-close{padding:55px 0 75px}}
+
+/* Navigation tuning for the expanded six-story portfolio */
+.case-nav{gap:13px}
+.case-nav a{font-size:9px;letter-spacing:.01em}
+.case-nav .nav-cta{white-space:nowrap}
