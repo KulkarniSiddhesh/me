@@ -41,6 +41,8 @@ This profile intentionally uses broad, public-safe descriptions. It does not dis
 ## Leadership case studies
 
 - `index.html` remains the canonical homepage.
-- `case-studies.html` contains three public-safe leadership case studies: delivery predictability, customer performance and stability recovery, and engineering organisation growth with distributed-team leadership.
+- `case-studies.html` contains six public-safe leadership case studies: delivery predictability, customer performance and stability recovery, and engineering organisation growth with distributed-team leadership.
 - `archive-2026-12-26.html` preserves the homepage before the case-study expansion.
 - Keep customer identities, internal incident references, unreleased roadmap details, and unverified technical root causes out of public case studies.
+
+- Case study topics include delivery predictability, customer performance and stability recovery, platform strategy, leadership development, distributed teams, and responsible AI adoption.
