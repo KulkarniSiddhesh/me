@@ -62,3 +62,33 @@
 .education-line strong{min-width:90px;color:#dce8f5}
 .education-line span{color:#91a1b6}
 @media(max-width:760px){.impact{padding:54px 0 48px}.impact-metrics{grid-template-columns:1fr;gap:10px;margin:25px 0}.impact-metric{padding:20px}.impact-metric>strong{font-size:38px}.impact-case{padding:21px}.impact-case-grid{grid-template-columns:1fr;gap:18px}.impact-case-outcome{padding:17px}.impact-case-outcome strong{font-size:16px}.education-line{flex-direction:column;gap:3px}}
+
+/* Distributed leadership and remote opportunity positioning */
+.distributed{padding:110px 0;border-top:1px solid var(--line)}
+.distributed-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+.distributed-grid h2{font:700 clamp(30px,4vw,46px)/1.12 var(--display);letter-spacing:-.05em;margin:0 0 20px}
+.distributed-lede{font-size:13px;line-height:1.85;color:#a7b5c7;max-width:520px}
+.location-pills{display:flex;gap:8px;flex-wrap:wrap;margin:5px 0 28px}
+.location-pills span{border:1px solid var(--line);border-radius:30px;padding:9px 13px;color:#dce8f5;font-size:9px;letter-spacing:.1em}
+.distributed-practices>div{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.distributed-practices>div>span{font-size:10px;color:var(--cyan);font-weight:700}
+.distributed-practices p{font-size:11px;line-height:1.7;color:#9cacc0;margin:0}
+.distributed-practices strong{display:block;color:#e7edf5;font-size:12px;margin-bottom:4px}
+.remote-open{display:flex;align-items:center;gap:15px;padding:20px 22px;margin-top:32px;border:1px solid rgba(94,234,212,.25);border-radius:8px;background:rgba(94,234,212,.045)}
+.remote-open p{font-size:11px;line-height:1.65;color:#9cacc0;margin:0}
+.remote-open strong{color:#e7edf5;font-size:13px}
+.remote-indicator{width:9px;height:9px;border-radius:50%;background:#5eead4;box-shadow:0 0 0 5px rgba(94,234,212,.12);flex-shrink:0}
+.impact-story-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.impact-story{padding:26px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.025)}
+.impact-story h3{font:650 21px/1.3 var(--display);letter-spacing:-.03em;margin:16px 0 10px}
+.impact-story p{font-size:11px;line-height:1.75;color:#9cacc0}
+.story-result{display:flex;align-items:baseline;gap:10px;margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}
+.story-result strong{font:800 27px var(--display);color:var(--cyan)}
+.story-result span{font-size:9px;color:#9cacc0}
+.direct-contact{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px;padding-top:25px;border-top:1px solid var(--line)}
+.direct-contact a{display:flex;flex-direction:column;gap:7px;text-decoration:none}
+.direct-contact a span{font-size:8px;letter-spacing:.16em;color:var(--cyan);font-weight:700}
+.direct-contact a strong{font-size:13px;color:#e7edf5;font-weight:600}
+.direct-contact a:hover strong{color:var(--cyan)}
+.availability-note{font-size:11px;line-height:1.7;color:#9cacc0;margin:20px 0 0}
+@media(max-width:760px){.distributed{padding:54px 0 48px}.distributed-grid{grid-template-columns:1fr;gap:25px}.impact-story-grid{grid-template-columns:1fr}.impact-story{padding:21px}.direct-contact{flex-direction:column;gap:18px}.direct-contact a strong{font-size:12px}}
